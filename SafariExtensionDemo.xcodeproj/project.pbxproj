@@ -6,14 +6,72 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		98F874442F74FAB3001FD86F /* WebExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 98F8742C2F74FAB3001FD86F /* WebExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		98F878152F75F4FD001FD86F /* UserDefaultsKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F878142F75F4FA001FD86F /* UserDefaultsKeys.swift */; };
+		98F87BC12F75F56D001FD86F /* UserDefaultsKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98F878142F75F4FA001FD86F /* UserDefaultsKeys.swift */; };
+		98F87BC52F760A0D001FD86F /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 98F87BC42F760A0D001FD86F /* README.md */; };
+		98F87BC62F760A0D001FD86F /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 98F87BC42F760A0D001FD86F /* README.md */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		98F874422F74FAB3001FD86F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F8705F2F74E3FE001FD86F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 98F8742B2F74FAB3001FD86F;
+			remoteInfo = WebExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		98F874452F74FAB3001FD86F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				98F874442F74FAB3001FD86F /* WebExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		98F870672F74E3FE001FD86F /* SafariExtensionDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SafariExtensionDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		98F8742C2F74FAB3001FD86F /* WebExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WebExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		98F878142F75F4FA001FD86F /* UserDefaultsKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsKeys.swift; sourceTree = "<group>"; };
+		98F87BC42F760A0D001FD86F /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		98F87F722F761CDB001FD86F /* SafariExtension.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = SafariExtension.gif; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		98F874482F74FAB3001FD86F /* Exceptions for "WebExtension" folder in "WebExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 98F8742B2F74FAB3001FD86F /* WebExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		98F870692F74E3FE001FD86F /* SafariExtensionDemo */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = SafariExtensionDemo;
+			sourceTree = "<group>";
+		};
+		98F8742D2F74FAB3001FD86F /* WebExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				98F874482F74FAB3001FD86F /* Exceptions for "WebExtension" folder in "WebExtension" target */,
+			);
+			explicitFolders = (
+				Resources/_locales,
+				Resources/images,
+			);
+			path = WebExtension;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,13 +84,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		98F874292F74FAB3001FD86F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		98F8705E2F74E3FE001FD86F = {
 			isa = PBXGroup;
 			children = (
+				98F87F722F761CDB001FD86F /* SafariExtension.gif */,
+				98F87BC42F760A0D001FD86F /* README.md */,
+				98F878142F75F4FA001FD86F /* UserDefaultsKeys.swift */,
 				98F870692F74E3FE001FD86F /* SafariExtensionDemo */,
+				98F8742D2F74FAB3001FD86F /* WebExtension */,
 				98F870682F74E3FE001FD86F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +110,7 @@
 			isa = PBXGroup;
 			children = (
 				98F870672F74E3FE001FD86F /* SafariExtensionDemo.app */,
+				98F8742C2F74FAB3001FD86F /* WebExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,10 +125,12 @@
 				98F870632F74E3FE001FD86F /* Sources */,
 				98F870642F74E3FE001FD86F /* Frameworks */,
 				98F870652F74E3FE001FD86F /* Resources */,
+				98F874452F74FAB3001FD86F /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				98F874432F74FAB3001FD86F /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				98F870692F74E3FE001FD86F /* SafariExtensionDemo */,
@@ -69,6 +141,28 @@
 			productName = SafariExtensionDemo;
 			productReference = 98F870672F74E3FE001FD86F /* SafariExtensionDemo.app */;
 			productType = "com.apple.product-type.application";
+		};
+		98F8742B2F74FAB3001FD86F /* WebExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 98F874492F74FAB3001FD86F /* Build configuration list for PBXNativeTarget "WebExtension" */;
+			buildPhases = (
+				98F874282F74FAB3001FD86F /* Sources */,
+				98F874292F74FAB3001FD86F /* Frameworks */,
+				98F8742A2F74FAB3001FD86F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				98F8742D2F74FAB3001FD86F /* WebExtension */,
+			);
+			name = WebExtension;
+			packageProductDependencies = (
+			);
+			productName = WebExtension;
+			productReference = 98F8742C2F74FAB3001FD86F /* WebExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -81,6 +175,9 @@
 				LastUpgradeCheck = 2640;
 				TargetAttributes = {
 					98F870662F74E3FE001FD86F = {
+						CreatedOnToolsVersion = 26.4;
+					};
+					98F8742B2F74FAB3001FD86F = {
 						CreatedOnToolsVersion = 26.4;
 					};
 				};
@@ -100,6 +197,7 @@
 			projectRoot = "";
 			targets = (
 				98F870662F74E3FE001FD86F /* SafariExtensionDemo */,
+				98F8742B2F74FAB3001FD86F /* WebExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -109,6 +207,15 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				98F87BC52F760A0D001FD86F /* README.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98F8742A2F74FAB3001FD86F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				98F87BC62F760A0D001FD86F /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,10 +226,27 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				98F878152F75F4FD001FD86F /* UserDefaultsKeys.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98F874282F74FAB3001FD86F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				98F87BC12F75F56D001FD86F /* UserDefaultsKeys.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		98F874432F74FAB3001FD86F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 98F8742B2F74FAB3001FD86F /* WebExtension */;
+			targetProxy = 98F874422F74FAB3001FD86F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		98F870702F74E3FE001FD86F /* Debug */ = {
@@ -251,6 +375,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SafariExtensionDemo/SafariExtensionDemo.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = NLTYK5T6U3;
@@ -283,6 +408,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SafariExtensionDemo/SafariExtensionDemo.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = NLTYK5T6U3;
@@ -310,6 +436,74 @@
 			};
 			name = Release;
 		};
+		98F874462F74FAB3001FD86F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WebExtension/WebExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NLTYK5T6U3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WebExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WebExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = itsuki.enjoy.SafariExtensionDemo.WebExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		98F874472F74FAB3001FD86F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WebExtension/WebExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NLTYK5T6U3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WebExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WebExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = itsuki.enjoy.SafariExtensionDemo.WebExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -327,6 +521,15 @@
 			buildConfigurations = (
 				98F870732F74E3FE001FD86F /* Debug */,
 				98F870742F74E3FE001FD86F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		98F874492F74FAB3001FD86F /* Build configuration list for PBXNativeTarget "WebExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98F874462F74FAB3001FD86F /* Debug */,
+				98F874472F74FAB3001FD86F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
